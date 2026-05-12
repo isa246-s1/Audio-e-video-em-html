@@ -1,0 +1,32 @@
+# =========================
+# GITIGNORE PARA HTML/CSS
+# =========================
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Pastas do editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Cache
+.cache/
+
+# Arquivos de ambiente
+.env
+
+# Build
+dist/
+build/
+
+# Backup
+*.bak
